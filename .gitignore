@@ -1,0 +1,103 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+.npm/
+
+# Build outputs
+dist/
+build/
+out/
+coverage/
+.next/
+.vercel/
+
+# TypeScript
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+
+# Cache
+.cache/
+.parcel-cache/
+.eslintcache
+
+# Testing
+coverage/
+.nyc_output/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# MongoDB
+data/db/
+mongodb-data/
+
+# Local uploads/assets
+uploads/
+storage/
+
+# Three.js / Blender exports (generated)
+generated/
+exports/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Docker
+.docker/
+
+# Runtime dumps
+*.pid
+*.seed
+*.pid.lock
+
+# Package managers
+.yarn/
+.pnp.*
+
+# Mac resource forks
+._*
+
+# Windows
+ehthumbs.db
+
+# Local simulator outputs
+sim-output/
+telemetry-dumps/
+
+# Generated registry/cache files
+registry-cache/
+component-cache/
+
+# Keep source markdown builds
+# builds/**/*.md  <-- DO NOT IGNORE
+
+# Keep source GLBs if they are versioned
+# models/**/*.glb <-- only ignore if regenerated automatically

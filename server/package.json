@@ -1,0 +1,19 @@
+{
+  "author": "",
+  "name": "server",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^25.9.3"
+  },
+  "dependencies": {
+    "mongoose": "^9.7.0"
+  }
+}
